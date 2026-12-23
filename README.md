@@ -12,6 +12,24 @@ Bawwab is an Arabic-first, RTL SaaS platform that helps Saudi entrepreneurs and 
 - Includes a scenario simulator for exploring the impact of business decisions before taking them.
 - Uses a Python evaluation harness to regression-test compliance logic and LLM outputs against structured rules.
 
+## Screenshots
+
+**Landing page**
+
+<img src="docs/screenshots/landing.png" alt="Landing page" width="320">
+
+**Compliance dashboard**
+
+<img src="docs/screenshots/dashboard.png" alt="Compliance dashboard" width="320">
+
+**Scenario simulator**
+
+<img src="docs/screenshots/simulator.png" alt="Scenario simulator" width="320">
+
+**Compliance calendar**
+
+<img src="docs/screenshots/calendar.png" alt="Compliance calendar" width="320">
+
 ## My role
 
 Founder and sole engineer. I researched the problem, designed the interface and design system in Figma, built the frontend, backend, database, and AI integrations, and led the responsive overhaul for phone and tablet.
