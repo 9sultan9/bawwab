@@ -67,3 +67,7 @@ Next.js · TypeScript · Tailwind CSS · shadcn/ui · Prisma · PostgreSQL · An
 ---
 
 Built by [Sultan Al-Dawsari](https://github.com/9sultan9), AI Forward Deployed Engineer.
+
+## Architecture
+
+See the [sanitized architecture deep dive](docs/architecture.md) for system design, the deterministic-rules-first approach, and how the LLM advisor is grounded and evaluated.
